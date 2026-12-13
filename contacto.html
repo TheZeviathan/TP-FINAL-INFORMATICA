@@ -1,15 +1,25 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
-  <title>Garbo | Contacto</title>
-
-  <link rel="icon" type="image/png" href="imgs/Icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <title>Garbo | Contacto</title>
+
+  <meta
+    name="description"
+    content="Contactate con Garbo, Centro Integral de Dermocosmética. Consultas, información y turnos."
+  >
+
+  <link rel="icon" type="image/png" href="imgs/Icon.png">
+
   <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
 
   <!-- Estilos propios -->
   <link rel="stylesheet" href="css/styles.css">
@@ -21,189 +31,407 @@
     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
     crossorigin=""
   >
+
 </head>
 
 <body>
 
-<header>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
+  <!-- ==========================================
+       ENCABEZADO Y NAVEGACIÓN
+  =========================================== -->
 
-      <!-- LOGO Y NOMBRE -->
-      <a class="navbar-brand d-flex align-items-center gap-2"
-         href="index.html"
-         aria-label="Garbo, página de inicio">
+  <header>
 
-        <img
-          src="imgs/Icon.png"
-          alt=""
-          class="logo-garbo"
-          width="42"
-          height="42"
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+      <div class="container">
+
+        <!-- LOGO Y NOMBRE -->
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="index.html"
+          aria-label="Garbo, página de inicio"
         >
 
-        <span>Garbo</span>
-      </a>
+          <img
+            src="imgs/Icon.png"
+            alt=""
+            class="logo-garbo"
+            width="42"
+            height="42"
+          >
 
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Inicio</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="tratamientos.html">Tratamientos</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="galeria.html">Galería</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="juego.html">Juego</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" href="contacto.html">Contacto</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="creditos.html">Créditos</a>
-          </li>
-        </ul>
-      </div>
+          <span>Garbo</span>
 
-    </div>
-  </nav>
-</header>
+        </a>
 
-<main class="container my-5">
 
-  <h1 class="text-center mb-4">Contacto</h1>
+        <!-- BOTÓN PARA MENÚ EN CELULARES -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+        >
 
-  <p class="lead text-center mb-5">
-    Si deseas realizar una consulta, solicitar asesoramiento
-    o coordinar un turno, podés comunicarte a través
-    de los siguientes medios.
-  </p>
+          <span class="navbar-toggler-icon"></span>
 
-  <div class="row g-5">
+        </button>
 
-    <!-- INFORMACIÓN -->
-    <div class="col-md-6">
-      <h2>Información</h2>
 
-      <p>
-        En Garbo priorizamos la atención personalizada,
-        por lo que recomendamos coordinar previamente
-        cada visita para poder dedicar el tiempo necesario
-        a cada paciente.
-      </p>
+        <!-- ENLACES DE NAVEGACIÓN -->
+        <div class="collapse navbar-collapse" id="mainNav">
 
-      <p><strong>Dirección:</strong> Camargo 814, piso 5, Buenos Aires</p>
-      <p><strong>Teléfono:</strong> +54 11 1234 5678</p>
-      <p><strong>Email:</strong> contacto@garbo.com</p>
-      <p><strong>Instagram:</strong> garbo.dermoestetica</p>
+          <ul class="navbar-nav ms-auto">
 
-      <p>
-        <strong>Horario de atención:</strong><br>
-        Lunes a Viernes de 9:00 a 18:00 hs
-      </p>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">
+                Inicio
+              </a>
+            </li>
 
-      <p>
-        También podés escribir para recibir orientación
-        sobre tratamientos, productos dermocosméticos
-        o resolver dudas relacionadas con tu rutina de cuidado.
-      </p>
-    </div>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#tratamientos">
+                Tratamientos
+              </a>
+            </li>
 
-    <!-- UBICACIÓN -->
-    <div class="col-md-6">
-      <h2>Ubicación</h2>
+            <li class="nav-item">
+              <a class="nav-link" href="galeria.html">
+                Galería
+              </a>
+            </li>
 
-      <p>
-        Nos encontramos en la ciudad de Buenos Aires,
-        en un espacio preparado para brindar
-        comodidad, privacidad y atención profesional.
-      </p>
+            <li class="nav-item">
+              <a class="nav-link" href="juego.html">
+                Juego
+              </a>
+            </li>
 
-      <!-- El mapa conserva el tamaño original de 300 px -->
-      <div
-        id="mapa"
-        role="region"
-        aria-label="Mapa con la ubicación de Garbo"
-      ></div>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                href="contacto.html"
+                aria-current="page"
+              >
+                Contacto
+              </a>
+            </li>
 
-      <p id="estadoMapa" class="mapa-creditos mt-2" role="status">
-        Cargando ubicación...
-      </p>
+            <li class="nav-item">
+              <a class="nav-link" href="creditos.html">
+                Créditos
+              </a>
+            </li>
 
-      <p class="mapa-creditos">
-        Mapa proporcionado por
-        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">
-          OpenStreetMap
-        </a>.
-      </p>
-    </div>
+          </ul>
 
-  </div>
-
-  <!-- FORMULARIO -->
-  <div class="row justify-content-center mt-5">
-
-    <div class="col-md-8 col-lg-6">
-
-      <div class="form-box">
-
-        <h2 class="text-center mb-4">Envíanos un mensaje</h2>
-
-        <form id="contactForm">
-
-          <div class="mb-3">
-            <label for="nombre" class="form-label">Nombre completo</label>
-            <input type="text" id="nombre" class="form-control" required>
-          </div>
-
-          <div class="mb-3">
-            <label for="email" class="form-label">Email</label>
-            <input type="email" id="email" class="form-control" required>
-          </div>
-
-          <div class="mb-3">
-            <label for="telefono" class="form-label">Teléfono</label>
-            <input type="tel" id="telefono" class="form-control" required>
-          </div>
-
-          <div class="mb-3">
-            <label for="mensaje" class="form-label">Mensaje</label>
-            <textarea id="mensaje" rows="4" class="form-control" required></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-dark w-100">Enviar</button>
-
-        </form>
+        </div>
 
       </div>
 
+    </nav>
+
+  </header>
+
+
+  <!-- ==========================================
+       CONTENIDO PRINCIPAL
+  =========================================== -->
+
+  <main class="container my-5">
+
+    <h1 class="text-center mb-4">
+      Contacto
+    </h1>
+
+    <p class="lead text-center mb-5">
+      Si deseas realizar una consulta, solicitar asesoramiento
+      o coordinar un turno, podés comunicarte a través
+      de los siguientes medios.
+    </p>
+
+
+    <!-- ==========================================
+         INFORMACIÓN Y UBICACIÓN
+    =========================================== -->
+
+    <div class="row g-5">
+
+
+      <!-- INFORMACIÓN -->
+      <section class="col-md-6">
+
+        <h2>Información</h2>
+
+        <p>
+          En Garbo priorizamos la atención personalizada,
+          por lo que recomendamos coordinar previamente
+          cada visita para poder dedicar el tiempo necesario
+          a cada paciente.
+        </p>
+
+        <p>
+          <strong>Dirección:</strong>
+          Camargo 814, piso 5, Buenos Aires
+        </p>
+
+        <p>
+          <strong>Teléfono:</strong>
+          +54 11 1234 5678
+        </p>
+
+        <p>
+          <strong>Email:</strong>
+          contacto@garbo.com
+        </p>
+
+        <p>
+          <strong>Instagram:</strong>
+          garbo.dermoestetica
+        </p>
+
+        <p>
+          <strong>Horario de atención:</strong><br>
+          Lunes a Viernes de 9:00 a 18:00 hs
+        </p>
+
+        <p>
+          También podés escribir para recibir orientación
+          sobre tratamientos, productos dermocosméticos
+          o resolver dudas relacionadas con tu rutina de cuidado.
+        </p>
+
+      </section>
+
+
+      <!-- UBICACIÓN -->
+      <section class="col-md-6">
+
+        <h2>Ubicación</h2>
+
+        <p>
+          Nos encontramos en la ciudad de Buenos Aires,
+          en un espacio preparado para brindar
+          comodidad, privacidad y atención profesional.
+        </p>
+
+
+        <!-- MAPA -->
+        <div
+          id="mapa"
+          role="region"
+          aria-label="Mapa con la ubicación de Garbo"
+        ></div>
+
+
+        <!-- ESTADO DEL MAPA -->
+        <p
+          id="estadoMapa"
+          class="mapa-creditos mt-2"
+          role="status"
+          aria-live="polite"
+        >
+          Cargando ubicación...
+        </p>
+
+
+        <!-- CRÉDITOS DEL MAPA -->
+        <p class="mapa-creditos">
+
+          Mapa proporcionado por
+
+          <a
+            href="https://www.openstreetmap.org/copyright"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            OpenStreetMap
+          </a>
+
+          y
+
+          <a
+            href="https://carto.com/attributions"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            CARTO
+          </a>.
+
+        </p>
+
+      </section>
+
     </div>
 
-  </div>
 
-</main>
+    <!-- ==========================================
+         FORMULARIO DE CONTACTO
+    =========================================== -->
 
-<footer class="footer-custom py-3 text-center bg-light">
-  <div class="container">
-    <p class="mb-0">garbo.dermoestetica@gmail.com</p>
-  </div>
-</footer>
+    <div class="row justify-content-center mt-5">
 
-<!-- Leaflet -->
-<script
-  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-  crossorigin=""
-></script>
+      <div class="col-md-8 col-lg-6">
 
-<!-- Bootstrap -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <div class="form-box">
 
-<!-- JavaScript propio -->
-<script src="js/verificador.js"></script>
+          <h2 class="text-center mb-4">
+            Envíanos un mensaje
+          </h2>
+
+
+          <form id="contactForm" novalidate>
+
+
+            <!-- NOMBRE -->
+            <div class="mb-3">
+
+              <label for="nombre" class="form-label">
+                Nombre completo
+              </label>
+
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                class="form-control"
+                autocomplete="name"
+                maxlength="100"
+                required
+              >
+
+            </div>
+
+
+            <!-- EMAIL -->
+            <div class="mb-3">
+
+              <label for="email" class="form-label">
+                Email
+              </label>
+
+              <input
+                type="email"
+                id="email"
+                name="_replyto"
+                class="form-control"
+                autocomplete="email"
+                maxlength="150"
+                required
+              >
+
+            </div>
+
+
+            <!-- TELÉFONO -->
+            <div class="mb-3">
+
+              <label for="telefono" class="form-label">
+                Teléfono
+              </label>
+
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                class="form-control"
+                autocomplete="tel"
+                maxlength="20"
+                placeholder="+54 11 1234-5678"
+                required
+              >
+
+            </div>
+
+
+            <!-- MENSAJE -->
+            <div class="mb-3">
+
+              <label for="mensaje" class="form-label">
+                Mensaje
+              </label>
+
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="4"
+                class="form-control"
+                maxlength="2000"
+                required
+              ></textarea>
+
+            </div>
+
+
+            <!-- MENSAJES DE VALIDACIÓN Y ENVÍO -->
+            <div
+              id="estadoFormulario"
+              class="alert d-none mt-3"
+              role="alert"
+              aria-live="assertive"
+            ></div>
+
+
+            <!-- BOTÓN DE ENVÍO -->
+            <button
+              type="submit"
+              id="botonEnviar"
+              class="btn btn-dark w-100"
+            >
+              Enviar
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- ==========================================
+       PIE DE PÁGINA
+  =========================================== -->
+
+  <footer class="footer-custom py-3 text-center bg-light">
+
+    <div class="container">
+
+      <p class="mb-0">
+        garbo.dermoestetica@gmail.com
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ==========================================
+       SCRIPTS
+  =========================================== -->
+
+  <!-- Leaflet -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- JavaScript propio -->
+  <script src="js/verificador.js"></script>
 
 </body>
+
 </html>
