@@ -11,6 +11,13 @@ El sitio fue desarrollado utilizando HTML5, CSS3 y JavaScript, con Bootstrap com
 - **Sitio publicado:** https://thezeviathan.github.io/TP-FINAL-INFORMATICA/
 - **Repositorio de GitHub:** https://github.com/TheZeviathan/TP-FINAL-INFORMATICA
 
+## Documentación y presentación
+
+- **PDF de documentación:** https://drive.google.com/file/d/1EykZOWyCPS4QOpCoMokMup6bkXyNxkTL/view?usp=sharing
+
+---
+
+
 ## Tecnologías utilizadas
 
 - **HTML5:** estructura y organización semántica del contenido.
@@ -173,14 +180,6 @@ Durante el desarrollo del proyecto se utilizaron herramientas de inteligencia ar
 
 Las respuestas generadas por estas herramientas fueron utilizadas como material de consulta y asistencia. Las implementaciones se revisaron y adaptaron a las necesidades del proyecto, tomando las decisiones finales sobre el diseño, la estructura y las funcionalidades desarrolladas.
 
-## Documentación y presentación
-
-- **PDF de documentación:** pendiente de incorporar.
-- **Archivo de apoyo visual para la presentación:** pendiente de incorporar.
-
-Estos archivos se agregarán al repositorio una vez finalizados.
-
----
-
+----
 **Garbo – Centro Integral de Dermocosmética**  
 Trabajo Práctico Final de Informática General · 2026 · Turno Noche
