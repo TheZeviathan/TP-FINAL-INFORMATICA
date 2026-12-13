@@ -212,76 +212,6 @@ section {
   padding-bottom: 3rem;
 }
 
-/* ===== Cards Juego ===== */
-
-.card-game {
-  background: linear-gradient(145deg, #d7cce6, #e9e2f3);
-  color: transparent;
-  font-size: 2rem;
-  text-align: center;
-  padding: 30px;
-  cursor: pointer;
-  border-radius: 12px;
-  transition: 0.3s;
-  box-shadow: 0 4px 10px rgba(142, 68, 173, 0.08);
-}
-
-.card-game:hover {
-  transform: translateY(-4px);
-}
-
-.card-game.active {
-  color: #ffffff;
-  background: linear-gradient(145deg, #b07ac4, #8e44ad);
-}
-
-/* ===== Footer ===== */
-
-footer {
-  background-color: #9f8bb3;
-  color: #5a2483;
-  font-weight: 600;
-  text-shadow: 0 0 2px rgba(234, 0, 255, 0.671);
-  font-size: 0.9rem;
-}
-
-/* ============================= */
-/* TARJETAS CON EFECTO */
-/* ============================= */
-
-
-.valor-simple {
-  background: transparent;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  transform: none;
-  transition: none;
-}
-
-/* Títulos */
-.valor-simple h3,
-.valor-simple h4 {
-  color: #5c3974;
-  font-family: "Georgia", serif;
-  font-weight: 500;
-  margin-bottom: 0.75rem;
-}
-
-/* Descripciones */
-.valor-simple p {
-  color: #4a4a4a;
-  line-height: 1.6;
-  margin-bottom: 0;
-}
-
-/* Evita efectos visuales al pasar el cursor */
-.valor-simple:hover {
-  background: transparent;
-  box-shadow: none;
-  transform: none;
-}
-
 
 .valor-card {
   background: white;
@@ -325,33 +255,6 @@ footer {
   object-fit: contain;
   background-color: #000;
   cursor: zoom-in;
-}
-
-/* ===== MODAL ===== */
-
-.gallery-modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.9);
-  z-index: 9999;
-  justify-content: center;
-  align-items: center;
-}
-
-.gallery-modal img {
-  max-width: 90%;
-  max-height: 90%;
-  object-fit: contain;
-}
-
-.close-modal {
-  position: absolute;
-  top: 20px;
-  right: 30px;
-  font-size: 40px;
-  color: #fff;
-  cursor: pointer;
 }
 
 /* ===== BOTONES CARRUSEL ===== */
@@ -429,46 +332,6 @@ footer {
   }
 }
 
-
-.calendar-box {
-  background: white;
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-  max-width: 600px;
-  margin: auto;
-}
-
-.days-container {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 10px;
-  margin-top: 20px;
-}
-
-.day {
-  padding: 10px;
-  text-align: center;
-  background: #f1e9f7;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.day:hover {
-  background: #d7c3eb;
-}
-
-.day.selected {
-  background: #8e44ad;
-  color: white;
-}
-
-.day.disabled {
-  background: #ddd;
-  cursor: not-allowed;
-}
-
-
 /* ===== MAPA DE CONTACTO ===== */
 
 #mapa {
@@ -491,4 +354,15 @@ footer {
 
 #estadoMapa {
   overflow-wrap: anywhere;
+}
+
+
+/* ===== Footer ===== */
+
+footer {
+  background-color: #9f8bb3;
+  color: #5a2483;
+  font-weight: 600;
+  text-shadow: 0 0 2px rgba(234, 0, 255, 0.671);
+  font-size: 0.9rem;
 }
