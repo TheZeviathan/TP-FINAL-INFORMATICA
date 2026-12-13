@@ -249,3 +249,28 @@ footer {
   background: #ddd;
   cursor: not-allowed;
 }
+
+
+/* ===== MAPA DE CONTACTO ===== */
+
+#mapa {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.mapa-creditos {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.mapa-creditos a {
+  color: #70418a;
+  text-decoration: underline;
+}
+
+#estadoMapa {
+  overflow-wrap: anywhere;
+}
