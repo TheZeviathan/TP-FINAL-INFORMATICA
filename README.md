@@ -56,25 +56,35 @@ TP-FINAL-INFORMATICA/
 - **Contacto:** información institucional, mapa de ubicación y formulario.
 - **Créditos:** reconocimiento de las tecnologías y recursos utilizados.
 
+
+
 ## Funcionalidades principales
 
 ### Navegación
 
 El sitio cuenta con una barra de navegación compartida entre sus páginas. Se utiliza Bootstrap para adaptar el menú a distintos tamaños de pantalla.
 
+
+
 ### Galería
 
 La galería presenta imágenes mediante un carrusel de Bootstrap y utiliza JavaScript para complementar su funcionamiento.
 
+
+
 ### Juego
 
 Se incorpora un juego de trivia sobre garvo y sus tratamientos, programado en JavaScript, cuyo comportamiento se encuentra definido en `js/juego.js`.
+
+
 
 ### Formulario de contacto
 
 El formulario permite ingresar datos personales y un mensaje. JavaScript realiza comprobaciones sobre los campos ingresados.
 
 **Importante:** la versión actual valida los datos y genera una descarga de texto con la información ingresada. No realiza todavía el envío real del mensaje a un servidor o correo electrónico.
+
+
 
 ### Mapa interactivo y API pública
 
@@ -83,6 +93,8 @@ La página de contacto incorpora un mapa mediante Leaflet y utiliza el servicio 
 La consulta se realiza utilizando `fetch()` y `async/await`. La respuesta se procesa en formato JSON y se contemplan errores mediante verificaciones de respuesta y bloques `try/catch`.
 
 El mapa utiliza datos cartográficos de OpenStreetMap y debe conservar su correspondiente atribución.
+
+
 
 ## API y servicios externos
 
@@ -114,13 +126,11 @@ Se recomienda utilizar Live Server porque algunas funcionalidades que realizan s
 - **Año:** 2026.
 - **Autor:** Ivan Gianfrancesco.
 - **DNI:** 45320805.
-- **Mail:**<a href="mailto:gianfrancesco.ivan@gmail.com">gianfrancesco.ivan@gmail.com</a>
+- **Mail:** <a href="mailto:gianfrancesco.ivan@gmail.com">gianfrancesco.ivan@gmail.com</a>
 
 ## Uso de inteligencia artificial
 
-Durante el desarrollo se utilizó inteligencia artificial como herramienta de apoyo para realizar consultas técnicas, revisar fragmentos de código, resolver dudas y explorar alternativas de implementación.
-
-Las sugerencias fueron revisadas y adaptadas a las necesidades del proyecto.
+Se utilizó la inteligencia artificial "Copilote" como herramienta de apoyo durante el proceso de desarrollo, para realizar consultas técnicas sobre bugs, trabas de desarollo, explorar alternativas de implementación y se utilizo La IA "Gemini" para entender mejor la implementacion de API's y expandir el contenido textual de las paginas.
 
 ---
 
