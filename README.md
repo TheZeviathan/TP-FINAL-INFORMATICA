@@ -20,7 +20,7 @@ El sitio fue desarrollado utilizando HTML5, CSS3 y JavaScript, con Bootstrap com
 - **Bootstrap JavaScript Bundle:** comportamiento interactivo de componentes, como el menú de navegación.
 - **Leaflet:** biblioteca JavaScript para la visualización del mapa interactivo.
 - **Nominatim / OpenStreetMap:** servicio de geocodificación utilizado para obtener las coordenadas geográficas de una dirección.
-- **CARTO:** proveedor de teselas cartográficas utilizadas en la visualización del mapa.
+- **CARTO:** proveedor de "map tiles" utilizadas en la visualización del mapa.
 - **Formspree:** servicio externo que permite recibir y gestionar los mensajes enviados desde el formulario de contacto.
 
 ## Estructura del proyecto
@@ -59,7 +59,7 @@ TP-FINAL-INFORMATICA/
 - **Inicio:** presentación institucional de Garbo, identidad, valores y tratamientos.
 - **Tratamientos:** páginas individuales con información sobre los diferentes servicios.
 - **Galería:** carrusel interactivo de imágenes relacionadas con la dermocosmética.
-- **Juego:** actividad interactiva desarrollada con JavaScript.
+- **Juego:** Una trivia que toma en consideracion toda la infromacion sobre Garbo y sus tratamientos.
 - **Contacto:** información institucional, mapa de ubicación y formulario de contacto.
 - **Créditos:** reconocimiento de las tecnologías y recursos utilizados.
 
@@ -170,7 +170,6 @@ Durante el desarrollo del proyecto se utilizaron herramientas de inteligencia ar
 
 - **Microsoft Copilot:** se utilizó para realizar consultas técnicas, resolver errores de código, explorar alternativas de implementación y obtener orientación durante el desarrollo.
 - **Google Gemini:** se utilizó para profundizar en la comprensión de la implementación de APIs y ampliar algunos contenidos textuales de las páginas del sitio.
-- **ChatGPT:** se utilizó como herramienta de asistencia para revisar y corregir código, desarrollar funcionalidades, resolver dificultades técnicas y organizar la documentación del proyecto.
 
 Las respuestas generadas por estas herramientas fueron utilizadas como material de consulta y asistencia. Las implementaciones se revisaron y adaptaron a las necesidades del proyecto, tomando las decisiones finales sobre el diseño, la estructura y las funcionalidades desarrolladas.
 
