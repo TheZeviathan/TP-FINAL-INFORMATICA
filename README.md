@@ -94,8 +94,6 @@ La utilización de Nominatim debe respetar sus políticas de uso. La implementac
 
 ## Instalación y ejecución
 
-El proyecto no requiere un proceso de compilación previo.
-
 Para ejecutarlo localmente:
 
 1. Descargar o clonar el repositorio.
@@ -107,9 +105,6 @@ Para ejecutarlo localmente:
 
 Se recomienda utilizar Live Server porque algunas funcionalidades que realizan solicitudes a servicios externos pueden no funcionar correctamente al abrir los archivos directamente mediante `file://`.
 
-## Publicación
-
-El proyecto puede publicarse mediante un servicio de alojamiento de sitios estáticos, como GitHub Pages, siempre que se mantengan las rutas relativas y los recursos externos necesarios estén disponibles.
 
 ## Autoría
 
@@ -117,7 +112,9 @@ El proyecto puede publicarse mediante un servicio de alojamiento de sitios está
 - **Asignatura:** Informática General.
 - **Tipo de entrega:** Trabajo Práctico Final.
 - **Año:** 2026.
-- **Autor/a:** [Completar con nombre y apellido].
+- **Autor:** Ivan Gianfrancesco.
+- **DNI:** 45320805.
+- **Mail:**<a href="mailto:gianfrancesco.ivan@gmail.com">gianfrancesco.ivan@gmail.com</a>
 
 ## Uso de inteligencia artificial
 
