@@ -192,23 +192,6 @@ document.addEventListener("DOMContentLoaded", function () {
       }
 
 
-      // ==========================================
-      // COMPROBAR FORMSPREE
-      // ==========================================
-
-      // Comprueba si el endpoint todavía contiene el ejemplo del formulario.
-      // Mientras no se haya configurado correctamente, no realiza el envío.
-      if (FORM_ENDPOINT.includes("https://formspree.io/f/xoewdjep")) {
-
-        mostrarEstado(
-          "El formulario todavía no está conectado al servicio de envío.",
-          "error"
-        );
-
-        return;
-
-      }
-
 
       // ==========================================
       // ENVÍO REAL CON FORMSPREE
