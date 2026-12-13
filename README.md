@@ -135,3 +135,5 @@ Se utilizó la inteligencia artificial "Copilote" como herramienta de apoyo dura
 
 **Garbo – Centro Integral de Dermocosmética**  
 Trabajo Práctico Final de Informática General · 2026
+
+https://formspree.io/forms/xoewdjep/integration
