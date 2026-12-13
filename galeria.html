@@ -2,7 +2,11 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Museo Mecánico | Galería</title>
+  <title>Galería</title>
+  
+    <!-- Icono de la pestaña -->
+  <link rel="icon" type="image/png" href="imgs/Icon.png">
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- Bootstrap CSS -->
@@ -12,7 +16,7 @@
   >
 
   <!-- CSS propio -->
-  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
@@ -20,19 +24,45 @@
 <header>
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand" href="../index.html">Garbo</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+
+      
+
+  <!-- LOGO Y NOMBRE -->
+<a class="navbar-brand d-flex align-items-center gap-2"
+   href="index.html"
+   aria-label="Garbo, página de inicio">
+
+  <img
+    src="imgs/Icon.png"
+    alt=""
+    class="logo-garbo"
+    width="42"
+    height="42"
+  >
+
+  <span>Garbo</span>
+</a>
 
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="quien.html">Quiénes Somos</a></li>
-          <li class="nav-item"><a class="nav-link" href="tratamiento.html">Tratamientos</a></li>
-          <li class="nav-item"><a class="nav-link" href="dermocosmetica.html">Dermocosmética</a></li>
-          <li class="nav-item"><a class="nav-link active" href="galeria.html">Galería</a></li>
-          <li class="nav-item"><a class="nav-link" href="juego.html">Juego</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tratamientos.html">Tratamientos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="galeria.html">Galería</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="juego.html">Juego</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="creditos.html">Créditos</a>
+          </li>
         </ul>
       </div>
     </div>
@@ -52,22 +82,18 @@
   <div id="mainCarousel" class="carousel slide gallery-carousel" data-bs-ride="false">
     <div class="carousel-inner rounded shadow">
 
-      <div class="carousel-item active">
-        <img src="../imgs/lipieza.jpg" class="d-block w-100 carousel-img">
-      </div>
-
-      <div class="carousel-item"><img src="../imgs/dermapen.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/radiofrecuencia.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/capilar.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/corporal.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/peeling.webp" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/img_1.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/img_2.webp" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/img_3.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/img_4.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/img_5.jpeg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/img_6.jpeg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="../imgs/img_7.jpeg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item active"><img src="imgs/lipieza.jpg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/radiofrecuencia.jpg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/capilar.jpg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/corporal.jpg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/peeling.webp" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/img_1.jpg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/img_2.webp" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/img_3.jpg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/img_4.jpg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/img_5.jpeg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/img_6.jpeg" class="d-block w-100 carousel-img"></div>
+      <div class="carousel-item"><img src="imgs/img_7.jpeg" class="d-block w-100 carousel-img"></div>
 
     </div>
 
@@ -93,7 +119,7 @@
 </footer>
 
 <!-- JS -->
-<script src="../../js/gallery.js"></script>
+<script src="js/gallery.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
