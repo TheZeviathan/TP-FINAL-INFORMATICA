@@ -125,7 +125,6 @@ Se recomienda utilizar Live Server porque algunas funcionalidades que realizan s
 - **Tipo de entrega:** Trabajo Práctico Final.
 - **Año:** 2026.
 - **Autor:** Ivan Gianfrancesco.
-- **DNI:** 45320805.
 - **Mail:** <a href="mailto:gianfrancesco.ivan@gmail.com">gianfrancesco.ivan@gmail.com</a>
 
 ## Uso de inteligencia artificial
