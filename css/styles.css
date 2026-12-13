@@ -15,6 +15,142 @@ body {
   display: block;
 }
 
+
+/* ============================================= */
+/* GARBO - EFECTO AURORA EN LAS LETRAS */
+/* ============================================= */
+
+/* SECCIÓN 1: ESTILO PRINCIPAL DEL TÍTULO */
+
+.titulo-garbo {
+  position: relative; /* Permite posicionar elementos decorativos respecto al título. */
+  display: inline-block; /* Hace que el título ocupe solamente el espacio de su contenido. */
+
+  font-family: 'Cinzel Decorative', serif; /* Aplica la tipografía decorativa de Garbo. */
+  font-size: clamp(4.5rem, 12vw, 9rem); /* Adapta el tamaño a la pantalla, con un mínimo y máximo. */
+  font-weight: 700; /* Define el grosor de las letras. */
+  text-align: center; /* Centra el texto. */
+  letter-spacing: 5px; /* Separa las letras para darles un aspecto elegante. */
+  line-height: 1.2; /* Controla la altura de la línea. */
+  margin-bottom: 25px; /* Agrega espacio debajo del título. */
+
+  /* Crea una combinación de colores. */
+  background: linear-gradient(
+    120deg,
+    #70418a, /* Violeta oscuro. */
+    #c18bdf, /* Lavanda. */
+    #f0b5e8, /* Rosa suave. */
+    #9870dc, /* Violeta claro. */
+    #70418a  /* Regresa al violeta inicial para cerrar el degradado. */
+  );
+
+  background-size: 300% 300%; /* Agranda el degradado para permitir que se desplace. */
+
+  background-clip: text; /* Recorta el fondo para que solamente se vea dentro de las letras. */
+  -webkit-text-fill-color: transparent; /* Hace transparente el color original del texto y deja ver el degradado. */
+
+  animation: auroraLetras 6s ease-in-out infinite; /* Ejecuta el movimiento de colores continuamente. */
+}
+
+
+/* SECCIÓN 2: REFLEJO LUMINOSO SOBRE LAS LETRAS */
+
+/* "::after" crea una segunda capa de texto encima del título original. */
+.titulo-garbo::after {
+  content: "Garbo"; /* Repite el texto para crear el efecto de luz. */
+  position: absolute; /* Superpone esta capa sobre el título original. */
+  inset: 0; /* Hace que ocupe exactamente la misma posición que el título. */
+
+  font: inherit; /* Hereda la tipografía, tamaño y grosor del título original. */
+  letter-spacing: inherit; /* Mantiene la misma separación entre las letras. */
+
+  /* Crea una franja de luz blanca y lavanda. */
+  background: linear-gradient(
+    100deg,
+    transparent 10%, /* La luz comienza de forma transparente. */
+    rgba(255, 255, 255, 0.85) 45%, /* Zona de luz blanca. */
+    rgba(218, 170, 255, 0.9) 55%, /* Reflejo violeta claro. */
+    transparent 85% /* La luz vuelve a desaparecer. */
+  );
+
+  background-size: 250% 100%; /* Permite desplazar la franja luminosa. */
+
+  background-clip: text; /* Limita el reflejo a la forma de las letras. */
+  -webkit-text-fill-color: transparent; /* Hace transparente el texto de esta capa para mostrar el reflejo. */
+
+  mix-blend-mode: screen; /* Combina la luz con los colores de la capa inferior. */
+  filter: blur(1px); /* Suaviza los bordes del reflejo luminoso. */
+
+  animation: brilloAurora 5s ease-in-out infinite; /* Hace que el reflejo recorra el título periódicamente. */
+
+  pointer-events: none; /* Evita que esta capa interfiera con el cursor o los clics. */
+}
+
+
+/* SECCIÓN 3: ANIMACIÓN DEL DEGRADADO DE COLORES */
+
+@keyframes auroraLetras {
+
+  0%, 100% {
+    background-position: 0% 50%; /* El degradado comienza en su posición inicial. */
+  }
+
+  50% {
+    background-position: 100% 50%; /* Los colores se desplazan hacia el extremo opuesto. */
+  }
+}
+
+
+/* SECCIÓN 4: ANIMACIÓN DEL REFLEJO DE LUZ */
+
+@keyframes brilloAurora {
+
+  0%, 15% {
+    background-position: 150% 50%; /* La luz comienza fuera de la zona visible. */
+    opacity: 0; /* Permanece invisible al comienzo. */
+  }
+
+  35% {
+    opacity: 0.8; /* El reflejo aumenta su intensidad. */
+  }
+
+  65% {
+    background-position: -50% 50%; /* La luz atraviesa las letras y sale por el otro extremo. */
+    opacity: 0.7; /* Mantiene una luminosidad suave durante el recorrido. */
+  }
+
+  85%, 100% {
+    background-position: -50% 50%; /* La luz queda fuera del título. */
+    opacity: 0; /* Desaparece hasta el siguiente ciclo. */
+  }
+}
+
+
+/* SECCIÓN 5: ADAPTACIÓN A PANTALLAS PEQUEÑAS */
+
+@media (max-width: 576px) {
+  .titulo-garbo {
+    font-size: 3.5rem; /* Reduce el tamaño del título en celulares. */
+    letter-spacing: 2px; /* Reduce la separación para evitar desbordamientos. */
+  }
+}
+
+
+/* SECCIÓN 6: ACCESIBILIDAD Y MOVIMIENTO REDUCIDO */
+
+/* Respeta la configuración del dispositivo de las personas
+   que prefieren reducir las animaciones. */
+@media (prefers-reduced-motion: reduce) {
+
+  .titulo-garbo,
+  .titulo-garbo::after {
+    animation: none; /* Desactiva las animaciones. */
+  }
+}
+/* ============================================= */
+
+
+
 /* ===== Tipografías ===== */
 
 h1, h2, h3 {
@@ -67,13 +203,13 @@ h2 {
 /* ===== Secciones ===== */
 
 main {
-  padding-top: 4rem;
+  padding-top: 1rem;
   padding-bottom: 4rem;
 }
 
 section {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
 }
 
 /* ===== Cards Juego ===== */
@@ -110,8 +246,42 @@ footer {
 }
 
 /* ============================= */
-/* TARJETAS DE VALORES - EFECTO */
+/* TARJETAS CON EFECTO */
 /* ============================= */
+
+
+.valor-simple {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+}
+
+/* Títulos */
+.valor-simple h3,
+.valor-simple h4 {
+  color: #5c3974;
+  font-family: "Georgia", serif;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+/* Descripciones */
+.valor-simple p {
+  color: #4a4a4a;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Evita efectos visuales al pasar el cursor */
+.valor-simple:hover {
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+
 
 .valor-card {
   background: white;
@@ -211,6 +381,54 @@ footer {
 .carousel-control-next-icon:hover {
   background-color: rgba(0,0,0,0.9);
 }
+
+
+/* ================================= */
+/* BANNER DE IMAGEN PARA TRATAMIENTOS */
+/* ================================= */
+
+.banner-tratamiento {
+  width: 100%;
+  max-width: 850px;
+  height: 190px;
+  margin: 0 auto 2rem;
+  overflow: hidden;
+  border-radius: 14px;
+
+  /* Degradado que se integra con el fondo de la página */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 18%,
+    black 82%,
+    transparent 100%
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 18%,
+    black 82%,
+    transparent 100%
+  );
+}
+
+.banner-tratamiento img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 576px) {
+  .banner-tratamiento {
+    height: 135px;
+    border-radius: 10px;
+  }
+}
+
 
 .calendar-box {
   background: white;
