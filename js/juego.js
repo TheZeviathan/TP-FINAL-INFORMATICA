@@ -8,6 +8,8 @@
 // BANCO DE PREGUNTAS
 // ==========================================
 
+// Array original con todas las preguntas.
+// Cada objeto contiene el texto, las opciones y el índice de la respuesta correcta.
 const preguntasOriginales = [
 
   {
@@ -117,8 +119,10 @@ const preguntasOriginales = [
 // VARIABLES DE ESTADO
 // ==========================================
 
+// Guarda las preguntas de la partida actual después de mezclarlas.
 let preguntas = [];
 
+// Almacena el nombre y los resultados obtenidos por el jugador.
 let jugador3 = {
   nombre: "",
   puntos: 0,
@@ -135,6 +139,7 @@ let respuestaSeleccionada = false;
 // ELEMENTOS DEL DOM
 // ==========================================
 
+// Referencias a los elementos HTML que se usan para controlar la interfaz del juego.
 const inputNombre3 = document.getElementById("nombre3");
 
 const btnComenzar3 = document.getElementById("comenzar3");
@@ -162,6 +167,7 @@ const instrucciones = document.getElementById("instrucciones");
 // MEZCLAR PREGUNTAS
 // ==========================================
 
+// Devuelve una copia mezclada sin modificar el array original de preguntas.
 function mezclarArray(arr) {
 
   const copia = [...arr];
@@ -183,6 +189,7 @@ function mezclarArray(arr) {
 // ACTUALIZAR CONTADOR
 // ==========================================
 
+// Actualiza el número de pregunta y los aciertos e errores visibles.
 function actualizarContador() {
 
   contador.textContent =
@@ -197,6 +204,7 @@ function actualizarContador() {
 // MOSTRAR PREGUNTA
 // ==========================================
 
+// Obtiene la pregunta actual y genera dinámicamente sus botones de respuesta.
 function mostrarPregunta() {
 
   const pregunta = preguntas[indicePregunta];
@@ -245,6 +253,7 @@ function mostrarPregunta() {
 // SELECCIONAR RESPUESTA
 // ==========================================
 
+// Evalúa la opción elegida, bloquea las respuestas y actualiza la puntuación.
 function seleccionarRespuesta(indiceElegido) {
 
   if (respuestaSeleccionada) {
@@ -262,6 +271,7 @@ function seleccionarRespuesta(indiceElegido) {
 
     boton.disabled = true;
 
+    // Marca en verde la opción correcta.
     if (index === pregunta.correcta) {
 
       boton.classList.remove("btn-outline-dark");
@@ -269,6 +279,7 @@ function seleccionarRespuesta(indiceElegido) {
       boton.classList.add("btn-success");
 
     } else if (index === indiceElegido) {
+      // Si la respuesta elegida fue incorrecta, la marca en rojo.
 
       boton.classList.remove("btn-outline-dark");
 
@@ -304,6 +315,7 @@ function seleccionarRespuesta(indiceElegido) {
 // SIGUIENTE PREGUNTA
 // ==========================================
 
+// Avanza solo si el jugador ya respondió la pregunta actual.
 function siguientePregunta() {
 
   if (!respuestaSeleccionada) {
@@ -329,6 +341,7 @@ function siguientePregunta() {
 // MOSTRAR RESULTADO FINAL
 // ==========================================
 
+// Oculta la última pregunta y construye la pantalla con el puntaje obtenido.
 function finDelJuego() {
 
   preguntaContainer.hidden = true;
@@ -395,6 +408,7 @@ function finDelJuego() {
 // REINICIAR JUEGO
 // ==========================================
 
+// Restablece todos los datos y devuelve al usuario a la pantalla inicial.
 function reiniciar() {
 
   jugador3 = {
@@ -446,6 +460,7 @@ function reiniciar() {
 // COMENZAR JUEGO
 // ==========================================
 
+// Inicia una nueva partida, mezcla las preguntas y muestra la primera.
 btnComenzar3.addEventListener("click", function () {
 
   if (juegoActivo) {
@@ -497,6 +512,7 @@ btnSiguiente.addEventListener("click", siguientePregunta);
 // MOSTRAR Y OCULTAR INSTRUCCIONES
 // ==========================================
 
+// Cambia la visibilidad de las instrucciones y actualiza el texto del botón.
 toggleInstrucciones.addEventListener("click", function () {
 
   const estaOculto = instrucciones.hidden;

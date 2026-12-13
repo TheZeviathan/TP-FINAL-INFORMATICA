@@ -1,5 +1,7 @@
 /* ===== Base ===== */
 
+/* Estilos generales aplicados a todo el cuerpo de las páginas.
+   También define la tipografía, el fondo lavanda y el color de texto principal. */
 body {
   font-family: "Helvetica Neue", Arial, sans-serif;
   background-color: #f4f1f7; /* gris con tinte lavanda */
@@ -151,8 +153,11 @@ body {
 
 
 
-/* ===== Tipografías ===== */
+/* ============================================= */
+/* TIPOGRAFÍAS GENERALES */
+/* ============================================= */
 
+/* Todos los encabezados usan una fuente clásica y el violeta oscuro de Garbo. */
 h1, h2, h3 {
   font-family: "Georgia", serif;
   color: #2e1f3a; /* morado oscuro elegante */
@@ -169,8 +174,11 @@ h2 {
   margin-bottom: 2rem;
 }
 
-/* ===== Navbar ===== */
+/* ============================================= */
+/* BARRA DE NAVEGACIÓN */
+/* ============================================= */
 
+/* !important prevalece sobre las clases de color predeterminadas de Bootstrap. */
 .navbar {
   background-color: #d7c3eb !important; /* gris con rosa-lavanda */
   padding-top: 1rem;
@@ -200,8 +208,11 @@ h2 {
 }
 
 
-/* ===== Secciones ===== */
+/* ============================================= */
+/* CONTENEDORES PRINCIPALES */
+/* ============================================= */
 
+/* Define el espacio vertical dentro del contenido principal y las secciones. */
 main {
   padding-top: 1rem;
   padding-bottom: 4rem;
@@ -212,7 +223,11 @@ section {
   padding-bottom: 3rem;
 }
 
+/* ============================================= */
+/* TARJETAS DE LOS TRATAMIENTOS */
+/* ============================================= */
 
+/* Estado normal: fondo blanco, borde suave y transición para los cambios visuales. */
 .valor-card {
   background: white;
   transition: all 0.35s ease;
@@ -220,7 +235,7 @@ section {
   border: 1px solid #e0e0e0;
 }
 
-/* Hover */
+/* Al pasar el cursor se eleva, aumenta ligeramente y muestra un degradado. */
 .valor-card:hover {
   transform: translateY(-8px) scale(1.02);
   box-shadow: 0 15px 35px rgba(160, 90, 200, 0.25);
@@ -228,23 +243,27 @@ section {
   border-color: #c084fc;
 }
 
-/* Título dentro de la tarjeta */
+/* El cambio de color del título también usa una transición suave. */
 .valor-card h5 {
   transition: all 0.3s ease;
 }
 
-/* Efecto sobre el título */
+/* Resalta el título y agrega una sombra luminosa al activar el efecto hover. */
 .valor-card:hover h5 {
   color: #8e24aa;
   text-shadow: 0 0 8px rgba(180, 120, 255, 0.4);
 }
 
+/* Los párrafos destacados se presentan en cursiva. */
 .lead {
   font-style: italic;
 }
 
-/* ===== GALERÍA ===== */
+/* ============================================= */
+/* GALERÍA Y CARRUSEL */
+/* ============================================= */
 
+/* Limita el ancho del carrusel y lo centra dentro de la página. */
 .gallery-carousel {
   max-width: 900px;
   margin: auto;
@@ -252,12 +271,13 @@ section {
 
 .carousel-img {
   height: 500px;
+  /* contain muestra la imagen completa sin recortarla. */
   object-fit: contain;
   background-color: #000;
   cursor: zoom-in;
 }
 
-/* ===== BOTONES CARRUSEL ===== */
+/* Posiciona los botones de anterior y siguiente sobre el carrusel. */
 
 .carousel-control-prev,
 .carousel-control-next {
@@ -286,10 +306,12 @@ section {
 }
 
 
-/* ================================= */
+/* ============================================= */
 /* BANNER DE IMAGEN PARA TRATAMIENTOS */
-/* ================================= */
+/* ============================================= */
 
+/* El contenedor tiene tamaño fijo y usa una máscara para difuminar sus bordes.
+   Esto permite que la imagen se integre visualmente con el fondo de la página. */
 .banner-tratamiento {
   width: 100%;
   max-width: 850px;
@@ -298,7 +320,8 @@ section {
   overflow: hidden;
   border-radius: 14px;
 
-  /* Degradado que se integra con el fondo de la página */
+  /* La máscara conserva la imagen visible en el centro y la vuelve transparente
+     hacia los bordes izquierdo y derecho. */
   -webkit-mask-image: linear-gradient(
     to right,
     transparent 0%,
@@ -324,7 +347,7 @@ section {
   display: block;
 }
 
-/* Adaptación para pantallas pequeñas */
+/* En celulares se reduce la altura y el radio de las esquinas del banner. */
 @media (max-width: 576px) {
   .banner-tratamiento {
     height: 135px;
@@ -332,8 +355,11 @@ section {
   }
 }
 
-/* ===== MAPA DE CONTACTO ===== */
+/* ============================================= */
+/* MAPA DE CONTACTO */
+/* ============================================= */
 
+/* Reserva un área rectangular visible para que Leaflet dibuje el mapa. */
 #mapa {
   width: 100%;
   height: 300px;
@@ -341,6 +367,7 @@ section {
   overflow: hidden;
 }
 
+/* Tamaño y color utilizados por el texto informativo y los créditos del mapa. */
 .mapa-creditos {
   font-size: 0.85rem;
   color: #666;
@@ -351,12 +378,15 @@ section {
   text-decoration: underline;
 }
 
+/* Permite cortar mensajes largos sin desbordar horizontalmente el contenedor. */
 #estadoMapa {
   overflow-wrap: anywhere;
 }
 
 
-/* ===== Footer ===== */
+/* ============================================= */
+/* PIE DE PÁGINA */
+/* ============================================= */
 
 footer {
   background-color: #9f8bb3;
@@ -367,12 +397,11 @@ footer {
 }
 
 
-/* Responsibe */
-
 /* ========================================== */
 /* RESPONSIVE - GALERÍA GARBO */
 /* ========================================== */
 
+/* El contenedor flexible limita el tamaño máximo y centra la galería. */
 .galeria-contenedor {
   width: 100%;
   max-width: 900px;
@@ -386,6 +415,7 @@ footer {
 
 .carousel-img {
   width: 100%;
+  /* clamp combina altura mínima, preferida y máxima según el tamaño de pantalla. */
   height: clamp(230px, 65vh, 500px);
   object-fit: contain;
   background-color: #000;
@@ -414,6 +444,7 @@ footer {
 /* RESPONSIVE - JUEGO GARBO */
 /* ========================================== */
 
+/* Mantiene el área del juego centrada y limita su ancho en pantallas grandes. */
 .trivia-card {
   width: 100%;
   max-width: 850px;
@@ -424,6 +455,7 @@ footer {
 }
 
 .pregunta-box {
+  /* Degradado violeta que diferencia visualmente la pregunta de las opciones. */
   background: linear-gradient(120deg, #70418a, #9870b5);
   overflow-wrap: anywhere;
 }
@@ -435,6 +467,7 @@ footer {
 
 .opcion-juego {
   min-height: 48px;
+  /* Permite que opciones largas se ajusten en varias líneas sin desbordarse. */
   white-space: normal;
   overflow-wrap: anywhere;
   text-align: left;
@@ -460,6 +493,8 @@ footer {
 /* MENÚ DE NAVEGACIÓN EN CELULARES */
 /* ========================================== */
 
+/* Reorganiza la navegación para pantallas menores a 992 píxeles.
+   Las reglas se aplican al menú desplegable de Bootstrap. */
 @media (max-width: 991.98px) {
 
   .navbar-collapse {
@@ -490,6 +525,8 @@ footer {
 /* TABLETS Y CELULARES */
 /* ========================================== */
 
+/* Reduce el carrusel y los controles para mantenerlos utilizables en tablets
+   y teléfonos. También disminuye el relleno de la tarjeta del juego. */
 @media (max-width: 768px) {
 
   .carousel-img {
@@ -521,6 +558,8 @@ footer {
 /* CELULARES PEQUEÑOS */
 /* ========================================== */
 
+/* Ajustes finales para teléfonos angostos: imágenes pequeñas, texto compacto
+   y botones que ocupan todo el ancho disponible. */
 @media (max-width: 576px) {
 
   .galeria-contenedor {
