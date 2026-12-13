@@ -1,257 +1,366 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Garbo | Centro Integral de Dermocosmética</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta name="description" content="Garbo, Centro Integral de Dermocosmética. Atención personalizada, tratamientos faciales y corporales y cuidado profesional de la piel.">
 
-  <!-- CSS -->
+  <title>Garbo | Centro Integral de Dermocosmética</title>
+
+  <!-- Icono de la pestaña -->
+  <link rel="icon" type="image/png" href="imgs/Icon.png">
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- CSS propio -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
-<header>
-  <nav class="navbar navbar-expand-lg navbar-custom">
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+      <div class="container">
+
+        <!-- LOGO Y NOMBRE -->
+        <a class="navbar-brand d-flex align-items-center gap-2"
+           href="index.html"
+           aria-label="Garbo, página de inicio">
+
+          <img
+            src="imgs/Icon.png"
+            alt=""
+            class="logo-garbo"
+            width="42"
+            height="42"
+          >
+
+          <span>Garbo</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Abrir o cerrar menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html" aria-current="page">Inicio</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="pages/quien.html">Quiénes Somos</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="pages/tratamiento.html">Tratamientos</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="pages/dermocosmetica.html">Dermocosmética</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="pages/galeria.html">Galería</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="pages/juego.html">Juego</a>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container my-5">
+
+    <!-- PRESENTACIÓN PRINCIPAL -->
+    <section class="text-center mb-5">
+      <h1 class="display-4 fw-bold">Garbo</h1>
+
+      <p class="lead mt-3">
+        Centro Integral de Dermocosmética orientado al bienestar total,
+        donde cada paciente vive una experiencia personalizada,
+        profesional y profundamente humana.
+      </p>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="mb-5 p-4 bg-light rounded shadow-sm">
+      <h2>Una Experiencia de Atención Diferente</h2>
+
+      <p>
+        Cada sesión en Garbo es un momento dedicado al bienestar.
+        Mientras se realiza el tratamiento, existe espacio para la charla,
+        el contacto humano y la orientación profesional.
+        La información clara y el acompañamiento constante forman parte
+        esencial del proceso.
+      </p>
+
+      <p>
+        No se trata solamente de aplicar un procedimiento técnico,
+        sino de comprender el estado actual de la piel,
+        evaluar hábitos, explicar cuidados posteriores
+        y establecer un plan progresivo adaptado a cada persona.
+      </p>
+
+      <p>
+        El compromiso no finaliza al terminar la consulta.
+        Continúa mediante seguimiento, asesoramiento constante
+        y acompañamiento integral.
+      </p>
+    </section>
+
+    <!-- FUNDADORA -->
+    <section class="mb-5">
+      <h2>Vocación, Formación y Compromiso</h2>
+
+      <p>
+        Garbo es el resultado del espíritu emprendedor de una profesional
+        que pone toda su sabiduría y pasión al servicio de sus pacientes.
+        Con años de capacitaciones constantes, actualización permanente
+        y formación especializada, el trabajo se desarrolla
+        bajo estándares de calidad y responsabilidad.
+      </p>
+
+      <p>
+        La búsqueda del perfeccionamiento continuo garantiza que cada tratamiento
+        se realice con conocimiento actualizado y técnicas adecuadas,
+        priorizando siempre la salud por sobre cualquier resultado estético inmediato.
+      </p>
+
+      <p>
+        La ética profesional guía cada decisión, cada recomendación
+        y cada protocolo aplicado.
+      </p>
+    </section>
+
+    <!-- VALORES -->
+    <section class="mb-5">
+      <h2>Valores que nos Definen</h2>
+
+      <div class="row mt-4 g-4">
+
+        <div class="col-md-6">
+          <article class="p-3 border rounded h-100 valor-card">
+            <h3>Respeto</h3>
+            <p>
+              Cada paciente es tratado con consideración, confidencialidad
+              y reconocimiento de su individualidad.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-6">
+          <article class="p-3 border rounded h-100 valor-card">
+            <h3>Empatía</h3>
+            <p>
+              Comprender necesidades, expectativas y procesos personales
+              es fundamental para brindar una atención auténtica.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-6">
+          <article class="p-3 border rounded h-100 valor-card">
+            <h3>Contención</h3>
+            <p>
+              Acompañar en cada etapa del tratamiento,
+              generando un espacio seguro y de confianza.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-6">
+          <article class="p-3 border rounded h-100 valor-card">
+            <h3>Compromiso con la Salud</h3>
+            <p>
+              La prioridad es siempre el cuidado responsable
+              y la preservación de la salud cutánea.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TRATAMIENTOS -->
+    <section class="mb-5">
+      <h2>Tratamientos Especializados</h2>
+
+      <p>
+        Los protocolos de trabajo en Garbo están diseñados para abordar
+        distintas necesidades cutáneas y corporales,
+        utilizando técnicas actualizadas y productos dermocosméticos de calidad.
+      </p>
+
+      <div class="row mt-4 g-4">
+
+        <div class="col-md-4">
+          <article class="p-3 border rounded shadow-sm h-100">
+            <h3>Limpieza Profunda / Dermoabrasión</h3>
+            <p>
+              Procedimiento orientado a la renovación celular,
+              eliminación de impurezas y mejora de la textura cutánea.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="p-3 border rounded shadow-sm h-100">
+            <h3>Peeling Estacional</h3>
+            <p>
+              Tratamiento renovador adaptado a la época del año,
+              promoviendo luminosidad y uniformidad en la piel.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="p-3 border rounded shadow-sm h-100">
+            <h3>Dermapen</h3>
+            <p>
+              Técnica de estimulación de colágeno que mejora firmeza,
+              textura y apariencia general de la piel.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="p-3 border rounded shadow-sm h-100">
+            <h3>Radiofrecuencia</h3>
+            <p>
+              Tratamiento reafirmante que estimula procesos naturales
+              de regeneración cutánea.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="p-3 border rounded shadow-sm h-100">
+            <h3>Tratamiento Capilar</h3>
+            <p>
+              Protocolos orientados al fortalecimiento del cuero cabelludo
+              y mejora de la salud capilar.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="p-3 border rounded shadow-sm h-100">
+            <h3>Tratamiento Corporal</h3>
+            <p>
+              Procedimientos personalizados destinados al bienestar corporal,
+              reafirmación y mejora de la calidad de la piel.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ACCESOS COMPLEMENTARIOS -->
+    <section class="mb-5">
+      <h2>Conocé más sobre Garbo</h2>
+
+      <div class="row g-3 mt-2">
+
+        <div class="col-md-6">
+          <article class="p-4 border rounded h-100">
+            <h3>Beneficios de los tratamientos</h3>
+
+            <p>
+              Conocé los beneficios del cuidado profesional
+              y la atención personalizada.
+            </p>
+
+            <a href="pages/beneficios.html" class="btn btn-dark">
+              Ver beneficios
+            </a>
+          </article>
+        </div>
+
+        <div class="col-md-6">
+          <article class="p-4 border rounded h-100">
+            <h3>Solicitá tu turno</h3>
+
+            <p>
+              Consultá el calendario y seleccioná una fecha
+              para solicitar tu turno.
+            </p>
+
+            <a href="pages/calendario.html" class="btn btn-dark">
+              Consultar turnos
+            </a>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CIERRE INSTITUCIONAL -->
+    <section class="mt-5 text-center">
+      <h2>Garbo es más que un centro estético</h2>
+
+      <p class="lead mt-3">
+        Es un espacio donde la profesionalidad se une con la calidez humana,
+        donde la salud y la estética conviven en equilibrio,
+        y donde cada persona encuentra un acompañamiento real.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA Y CRÉDITOS -->
+  <footer class="text-center py-4 mt-5">
     <div class="container">
 
-      <a class="navbar-brand" href="index.html">Garbo</a>
+      <p class="mb-1">
+        <strong>Garbo | Centro Integral de Dermocosmética</strong>
+      </p>
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+      <p class="mb-1">
+        Proyecto académico realizado para Informática General 2026.
+      </p>
 
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto">
+      <p class="mb-1">
+        Diseño y desarrollo: [Agregar nombre del estudiante].
+      </p>
 
-          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="pages/quien.html">Quiénes Somos</a></li>
-          <li class="nav-item"><a class="nav-link" href="pages/tratamiento.html">Tratamientos</a></li>
-          <li class="nav-item"><a class="nav-link" href="pages/dermocosmetica.html">Dermocosmética</a></li>
-          <li class="nav-item"><a class="nav-link" href="pages/galeria.html">Galería</a></li>
-          <li class="nav-item"><a class="nav-link" href="pages/juego.html">Juego</a></li>
-
-        </ul>
-      </div>
-    </div>
-  </nav>
-</header>
-
-<main class="container my-5">
-
-  <!-- HERO -->
-  <section class="text-center mb-5">
-    <h1 class="display-4 fw-bold">Garbo</h1>
-    <p class="lead mt-3">
-      Centro Integral de Dermocosmética orientado al bienestar total,
-      donde cada paciente vive una experiencia personalizada,
-      profesional y profundamente humana.
-    </p>
-  </section>
-
-
-  <!-- EXPERIENCIA -->
-  <section class="mb-5 p-4 bg-light rounded shadow-sm">
-    <h2>Una Experiencia de Atención Diferente</h2>
-
-    <p>
-      Cada sesión en Garbo es un momento dedicado al bienestar.
-      Mientras se realiza el tratamiento, existe espacio para la charla,
-      el contacto humano y la orientación profesional.
-      La información clara y el acompañamiento constante forman parte
-      esencial del proceso.
-    </p>
-
-    <p>
-      No se trata solamente de aplicar un procedimiento técnico,
-      sino de comprender el estado actual de la piel,
-      evaluar hábitos, explicar cuidados posteriores
-      y establecer un plan progresivo adaptado a cada persona.
-    </p>
-
-    <p>
-      El compromiso no finaliza al terminar la consulta.
-      Continúa mediante seguimiento, asesoramiento constante
-      y acompañamiento integral.
-    </p>
-  </section>
-
-  <!-- FUNDADORA -->
-  <section class="mb-5">
-    <h2>Vocación, Formación y Compromiso</h2>
-
-    <p>
-      Garbo es el resultado del espíritu emprendedor de una profesional
-      que pone toda su sabiduría y pasión al servicio de sus pacientes.
-      Con años de capacitaciones constantes, actualización permanente
-      y formación especializada, el trabajo se desarrolla
-      bajo estándares de calidad y responsabilidad.
-    </p>
-
-    <p>
-      La búsqueda del perfeccionamiento continuo garantiza que cada tratamiento
-      se realice con conocimiento actualizado y técnicas adecuadas,
-      priorizando siempre la salud por sobre cualquier resultado estético inmediato.
-    </p>
-
-    <p>
-      La ética profesional guía cada decisión, cada recomendación
-      y cada protocolo aplicado.
-    </p>
-  </section>
-
-  <!-- VALORES -->
-  <section class="mb-5">
-    <h2>Valores que nos Definen</h2>
-
-    <div class="row mt-4 g-4">
-
-      <div class="col-md-6">
-        <div class="p-3 border rounded h-100 valor-card">
-          <h5>Respeto</h5>
-          <p>
-            Cada paciente es tratado con consideración, confidencialidad
-            y reconocimiento de su individualidad.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6">
-        <div class="p-3 border rounded h-100 valor-card">
-          <h5>Empatía</h5>
-          <p>
-            Comprender necesidades, expectativas y procesos personales
-            es fundamental para brindar una atención auténtica.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6">
-        <div class="p-3 border rounded h-100 valor-card">
-          <h5>Contención</h5>
-          <p>
-            Acompañar en cada etapa del tratamiento,
-            generando un espacio seguro y de confianza.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6">
-        <div class="p-3 border rounded h-100 valor-card">
-          <h5>Compromiso con la Salud</h5>
-          <p>
-            La prioridad es siempre el cuidado responsable
-            y la preservación de la salud cutánea.
-          </p>
-        </div>
-      </div>
+      <p class="mb-0">
+        <small>
+          Sitio desarrollado con HTML, CSS, JavaScript y Bootstrap.
+          Todos los derechos reservados.
+        </small>
+      </p>
 
     </div>
-  </section>
+  </footer>
 
-  <!-- TRATAMIENTOS -->
-  <section class="mb-5">
-    <h2>Tratamientos Especializados</h2>
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
-    <p>
-      Los protocolos de trabajo en Garbo están diseñados para abordar
-      distintas necesidades cutáneas y corporales,
-      utilizando técnicas actualizadas y productos dermocosméticos de calidad.
-    </p>
+  <!-- JavaScript propio -->
+  <script src="js/ui.js"></script>
 
-    <div class="row mt-4 g-4">
-
-      <div class="col-md-4">
-        <div class="p-3 border rounded shadow-sm h-100">
-          <h5>Limpieza Profunda / Dermoabrasión</h5>
-          <p>
-            Procedimiento orientado a la renovación celular,
-            eliminación de impurezas y mejora de la textura cutánea.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="p-3 border rounded shadow-sm h-100">
-          <h5>Peeling Estacional</h5>
-          <p>
-            Tratamiento renovador adaptado a la época del año,
-            promoviendo luminosidad y uniformidad en la piel.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="p-3 border rounded shadow-sm h-100">
-          <h5>Dermapen</h5>
-          <p>
-            Técnica de estimulación de colágeno que mejora firmeza,
-            textura y apariencia general de la piel.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="p-3 border rounded shadow-sm h-100">
-          <h5>Radiofrecuencia</h5>
-          <p>
-            Tratamiento reafirmante que estimula procesos naturales
-            de regeneración cutánea.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="p-3 border rounded shadow-sm h-100">
-          <h5>Tratamiento Capilar</h5>
-          <p>
-            Protocolos orientados al fortalecimiento del cuero cabelludo
-            y mejora de la salud capilar.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="p-3 border rounded shadow-sm h-100">
-          <h5>Tratamiento Corporal</h5>
-          <p>
-            Procedimientos personalizados destinados al bienestar corporal,
-            reafirmación y mejora de la calidad de la piel.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CIERRE INSTITUCIONAL -->
-  <section class="mt-5 text-center">
-    <h3>Garbo es más que un centro estético</h3>
-    <p class="lead mt-3">
-      Es un espacio donde la profesionalidad se une con la calidez humana,
-      donde la salud y la estética conviven en equilibrio,
-      y donde cada persona encuentra un acompañamiento real.
-    </p>
-  </section>
-
-<li class="nav-item">
-  <a class="nav-link" href="beneficios.html">Beneficios</a>
-</li>
-
-<li class="nav-item">
-  <a class="nav-link" href="calendario.html">Turnos</a>
-</li>
-
-</main>
-
-<footer class="footer-custom text-center p-3">
-  <p>garbo.dermoestetica@gmail.com</p>
-</footer>
-
-<script src="../js/ui.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

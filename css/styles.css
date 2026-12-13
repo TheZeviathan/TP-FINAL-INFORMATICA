@@ -7,6 +7,14 @@ body {
   line-height: 1.6;
 }
 
+/* LOGO DE GARBO EN LA BARRA DE NAVEGACIÓN */
+.logo-garbo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  display: block;
+}
+
 /* ===== Tipografías ===== */
 
 h1, h2, h3 {
