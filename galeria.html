@@ -1,15 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Galería</title>
-  
-    <!-- Icono de la pestaña -->
-  <link rel="icon" type="image/png" href="imgs/Icon.png">
-
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Bootstrap CSS -->
+  <title>Garbo | Galería</title>
+
+  <link rel="icon" type="image/png" href="imgs/Icon.png">
+
+  <!-- Bootstrap -->
   <link
     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
     rel="stylesheet"
@@ -22,101 +22,305 @@
 <body>
 
 <header>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <nav class="navbar navbar-expand-lg navbar-custom">
     <div class="container">
 
-      
+      <!-- LOGO Y NOMBRE -->
+      <a
+        class="navbar-brand d-flex align-items-center gap-2"
+        href="index.html"
+        aria-label="Garbo, página de inicio"
+      >
+        <img
+          src="imgs/Icon.png"
+          alt=""
+          class="logo-garbo"
+          width="42"
+          height="42"
+        >
+        <span>Garbo</span>
+      </a>
 
-  <!-- LOGO Y NOMBRE -->
-<a class="navbar-brand d-flex align-items-center gap-2"
-   href="index.html"
-   aria-label="Garbo, página de inicio">
+      <!-- BOTÓN MENÚ PARA CELULARES -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-  <img
-    src="imgs/Icon.png"
-    alt=""
-    class="logo-garbo"
-    width="42"
-    height="42"
-  >
-
-  <span>Garbo</span>
-</a>
-
+      <!-- NAVEGACIÓN -->
       <div class="collapse navbar-collapse" id="mainNav">
+
         <ul class="navbar-nav ms-auto">
+
           <li class="nav-item">
             <a class="nav-link" href="index.html">Inicio</a>
           </li>
+
           <li class="nav-item">
-            <a class="nav-link" href="tratamientos.html">Tratamientos</a>
+            <a class="nav-link" href="index.html#tratamientos">Tratamientos</a>
           </li>
+
           <li class="nav-item">
-            <a class="nav-link active" href="galeria.html">Galería</a>
+            <a class="nav-link active" href="galeria.html" aria-current="page">Galería</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" href="juego.html">Juego</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" href="contacto.html">Contacto</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" href="creditos.html">Créditos</a>
           </li>
+
         </ul>
+
       </div>
     </div>
   </nav>
 </header>
 
+
 <main class="container my-5">
 
-  <section class="text-center mb-5">
+  <!-- TÍTULO -->
+  <section class="text-center mb-4">
+
     <h1>Galería Garbo</h1>
-    <p class="lead fst-italic mt-3">
+
+    <p class="lead mt-3">
       Registros visuales de tratamientos, aparatología y resultados.
     </p>
+
   </section>
 
-  <!-- CARRUSEL -->
-  <div id="mainCarousel" class="carousel slide gallery-carousel" data-bs-ride="false">
-    <div class="carousel-inner rounded shadow">
 
-      <div class="carousel-item active"><img src="imgs\limpieza.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/radiofrecuencia.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/capilar.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/corporal.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/peeling.webp" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/img_1.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/img_2.webp" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/img_3.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/img_4.jpg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/img_5.jpeg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/img_6.jpeg" class="d-block w-100 carousel-img"></div>
-      <div class="carousel-item"><img src="imgs/img_7.jpeg" class="d-block w-100 carousel-img"></div>
+  <!-- CARRUSEL -->
+  <section class="galeria-contenedor">
+
+    <div
+      id="mainCarousel"
+      class="carousel slide gallery-carousel"
+      data-bs-ride="false"
+      aria-label="Galería de imágenes de Garbo"
+    >
+
+      <div class="carousel-inner rounded shadow">
+
+        <div class="carousel-item active">
+          <img
+            src="imgs/limpieza.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Tratamiento de limpieza facial profunda"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/radiofrecuencia.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Tratamiento de radiofrecuencia facial"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/capilar.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Tratamiento dermocosmético capilar"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/corporal.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Tratamiento corporal"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/peeling.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Tratamiento de peeling"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/img_1.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Imagen de la galería Garbo"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/img_2.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Imagen de la galería Garbo"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/img_3.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Imagen de la galería Garbo"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/img_4.jpg"
+            class="d-block w-100 carousel-img"
+            alt="Imagen de la galería Garbo"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/img_5.jpeg"
+            class="d-block w-100 carousel-img"
+            alt="Imagen de la galería Garbo"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/img_6.jpeg"
+            class="d-block w-100 carousel-img"
+            alt="Imagen de la galería Garbo"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="imgs/img_7.jpeg"
+            class="d-block w-100 carousel-img"
+            alt="Imagen de la galería Garbo"
+            loading="lazy"
+          >
+        </div>
+
+      </div>
+
+
+      <!-- BOTÓN ANTERIOR -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#mainCarousel"
+        data-bs-slide="prev"
+        aria-label="Imagen anterior"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+
+
+      <!-- BOTÓN SIGUIENTE -->
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#mainCarousel"
+        data-bs-slide="next"
+        aria-label="Imagen siguiente"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
 
     </div>
 
-    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon"></span>
-    </button>
+    <p class="text-center mt-3 galeria-ayuda">
+      Podés utilizar las flechas para recorrer las imágenes o tocar una
+      para verla ampliada.
+    </p>
 
-    <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
-      <span class="carousel-control-next-icon"></span>
-    </button>
-  </div>
+  </section>
 
 </main>
 
 
+<!-- MODAL PARA AMPLIAR IMÁGENES -->
+<div
+  class="modal fade"
+  id="galleryModal"
+  tabindex="-1"
+  aria-labelledby="galleryModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+
+    <div class="modal-content galeria-modal">
+
+      <div class="modal-header border-0">
+
+        <h2 class="modal-title fs-5" id="galleryModalLabel">
+          Galería Garbo
+        </h2>
+
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Cerrar imagen"
+        ></button>
+
+      </div>
+
+      <div class="modal-body text-center">
+
+        <img
+          id="modalImg"
+          src=""
+          alt=""
+          class="img-fluid modal-img"
+        >
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+
+<!-- FOOTER -->
 <footer class="text-center py-4 mt-5">
+
   <div class="container">
     <p class="mb-0">garbo.dermoestetica@gmail.com</p>
   </div>
+
 </footer>
 
-<!-- JS -->
-<script src="js/gallery.js"></script>
+
+<!-- BOOTSTRAP -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JAVASCRIPT PROPIO -->
+<script src="js/gallery.js"></script>
+
 </body>
 </html>

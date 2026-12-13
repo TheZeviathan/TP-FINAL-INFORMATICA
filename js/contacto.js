@@ -164,7 +164,7 @@ document.addEventListener("DOMContentLoaded", function () {
       // COMPROBAR FORMSPREE
       // ==========================================
 
-      if (FORM_ENDPOINT.includes("TU_ID")) {
+      if (FORM_ENDPOINT.includes("https://formspree.io/f/xoewdjep")) {
 
         mostrarEstado(
           "El formulario todavía no está conectado al servicio de envío.",
@@ -404,22 +404,16 @@ document.addEventListener("DOMContentLoaded", function () {
       // ==========================================
 
       var capaMapa = L.tileLayer(
-        "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-        {
+  "https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_5piu_1_acce7b98010e4aef17051b5d",
+  {
+    attribution:
+      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
+      '&copy; <a href="https://carto.com/attributions">CARTO</a>',
+    maxZoom: 20
+  }
+).addTo(mapa);
 
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-
-          subdomains: "abcd",
-
-          maxZoom: 20
-
-        }
-      );
-
-      capaMapa.addTo(mapa);
-
-
+    
       // ==========================================
       // AGREGAR MARCADOR
       // ==========================================

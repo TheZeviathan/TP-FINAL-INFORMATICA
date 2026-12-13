@@ -1,130 +1,266 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
+
   <meta charset="UTF-8">
-  <title>Garbo | Trivia Dermocosmética</title>
-
-  <!-- Icono de la pestaña -->
-  <link rel="icon" type="image/png" href="imgs/Icon.png">
-
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <title>Garbo | Trivia Dermocosmética</title>
+
+  <link rel="icon" type="image/png" href="imgs/Icon.png">
+
   <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
 
   <!-- CSS propio -->
   <link rel="stylesheet" href="css/styles.css">
+
 </head>
 
 <body>
 
 <header>
+
   <nav class="navbar navbar-expand-lg navbar-custom">
+
     <div class="container">
 
-<!-- LOGO Y NOMBRE -->
-<a class="navbar-brand d-flex align-items-center gap-2"
-   href="index.html"
-   aria-label="Garbo, página de inicio">
+      <!-- LOGO Y NOMBRE -->
+      <a
+        class="navbar-brand d-flex align-items-center gap-2"
+        href="index.html"
+        aria-label="Garbo, página de inicio"
+      >
 
-  <img
-    src="imgs/Icon.png"
-    alt=""
-    class="logo-garbo"
-    width="42"
-    height="42"
-  >
+        <img
+          src="imgs/Icon.png"
+          alt=""
+          class="logo-garbo"
+          width="42"
+          height="42"
+        >
 
-  <span>Garbo</span>
-</a>
+        <span>Garbo</span>
 
+      </a>
+
+
+      <!-- BOTÓN MENÚ PARA CELULARES -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación"
+      >
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+
+      <!-- NAVEGACIÓN -->
       <div class="collapse navbar-collapse" id="mainNav">
+
         <ul class="navbar-nav ms-auto">
+
           <li class="nav-item">
             <a class="nav-link" href="index.html">Inicio</a>
           </li>
+
           <li class="nav-item">
-            <a class="nav-link" href="tratamientos.html">Tratamientos</a>
+            <a class="nav-link" href="index.html#tratamientos">Tratamientos</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" href="galeria.html">Galería</a>
           </li>
+
           <li class="nav-item">
-            <a class="nav-link active" href="juego.html">Juego</a>
+            <a class="nav-link active" href="juego.html" aria-current="page">Juego</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" href="contacto.html">Contacto</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" href="creditos.html">Créditos</a>
           </li>
+
         </ul>
+
       </div>
+
     </div>
+
   </nav>
+
 </header>
 
 
 <main class="container my-5">
 
-  <h1 class="mb-4">Trivia Garbo</h1>
-  <p>Poné a prueba tus conocimientos sobre dermocosmética y la historia del centro Garbo.</p>
+  <!-- PRESENTACIÓN -->
+  <section class="text-center mb-4">
 
-  <!-- Instrucciones -->
-<button id="toggle-instrucciones" class="btn btn-secondary mb-3">
-Ver instrucciones
-</button>
+    <h1>Trivia Garbo</h1>
 
-<div id="instrucciones" style="display:none;">
-<p><strong>Cómo jugar:</strong></p>
-<ul>
-<li>Ingresá tu nombre y presioná "Comenzar".</li>
-<li>Leé atentamente cada pregunta.</li>
-<li>Seleccioná una sola respuesta.</li>
-<li>No podrás cambiar tu respuesta una vez elegida.</li>
-<li>Presioná "Siguiente" para continuar.</li>
-<li>Al finalizar verás tu puntaje total.</li>
-</ul>
-</div>
+    <p class="lead">
+      Poné a prueba tus conocimientos sobre dermocosmética
+      y la historia del centro Garbo.
+    </p>
+
+  </section>
+
+
+  <!-- INSTRUCCIONES -->
+  <section class="instrucciones-juego mb-4">
+
+    <div class="text-center">
+
+      <button
+        id="toggle-instrucciones"
+        class="btn btn-secondary"
+        type="button"
+        aria-expanded="false"
+        aria-controls="instrucciones"
+      >
+        Ver instrucciones
+      </button>
+
+    </div>
+
+
+    <div id="instrucciones" class="instrucciones-contenido mt-3" hidden>
+
+      <h2 class="h5">Cómo jugar</h2>
+
+      <ul>
+
+        <li>Ingresá tu nombre y presioná "Comenzar".</li>
+
+        <li>Leé atentamente cada pregunta.</li>
+
+        <li>Seleccioná una sola respuesta.</li>
+
+        <li>No podrás cambiar tu respuesta una vez elegida.</li>
+
+        <li>Presioná "Siguiente" para continuar.</li>
+
+        <li>Al finalizar verás tu puntaje total.</li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
 
   <!-- JUEGO -->
-  <section class="card shadow-sm p-4">
+  <section class="card shadow-sm p-4 trivia-card">
 
+    <!-- INFORMACIÓN DEL JUGADOR -->
     <div id="jugador-info" class="mb-3">
-      <label for="nombre3" class="form-label">Ingresá tu nombre:</label>
-      <input id="nombre3" class="form-control mb-2" placeholder="Jugador">
-      <button id="comenzar3" class="btn btn-dark">Comenzar</button>
+
+      <label for="nombre3" class="form-label">
+        Ingresá tu nombre:
+      </label>
+
+      <input
+        id="nombre3"
+        class="form-control mb-3"
+        type="text"
+        placeholder="Jugador"
+        maxlength="40"
+        autocomplete="off"
+      >
+
+      <button id="comenzar3" class="btn btn-dark" type="button">
+        Comenzar
+      </button>
+
     </div>
 
-    <div id="pregunta-container" style="display:none;">
+
+    <!-- PREGUNTAS -->
+    <div id="pregunta-container" hidden>
 
       <div class="pregunta-box p-3 rounded text-white mb-3">
-        <h4 id="pregunta-texto"></h4>
+
+        <h2 id="pregunta-texto" class="h4 mb-0"></h2>
+
       </div>
 
-      <div id="contador" class="mb-3 fw-bold"></div>
 
-      <div id="opciones" class="d-grid gap-2"></div>
+      <!-- CONTADOR -->
+      <div
+        id="contador"
+        class="mb-3 fw-bold text-center"
+        aria-live="polite"
+      ></div>
 
-      <button id="siguiente" class="btn btn-secondary mt-3" disabled>Siguiente</button>
+
+      <!-- OPCIONES -->
+      <div
+        id="opciones"
+        class="d-grid gap-2"
+        aria-label="Opciones de respuesta"
+      ></div>
+
+
+      <!-- SIGUIENTE -->
+      <div class="text-center">
+
+        <button
+          id="siguiente"
+          class="btn btn-secondary mt-3"
+          type="button"
+          disabled
+        >
+          Siguiente
+        </button>
+
+      </div>
 
     </div>
 
-    <div id="resultado3" class="mt-4"></div>
+
+    <!-- RESULTADO -->
+    <div
+      id="resultado3"
+      class="mt-4 text-center"
+      aria-live="polite"
+    ></div>
 
   </section>
 
 </main>
 
 
+<!-- FOOTER -->
 <footer class="footer-custom py-3 text-center bg-light">
+
   <div class="container">
+
     <p class="mb-0">garbo.dermoestetica@gmail.com</p>
+
   </div>
+
 </footer>
 
-<script src="js/juego.js"></script>
+
+<!-- BOOTSTRAP -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JAVASCRIPT DEL JUEGO -->
+<script src="js/juego.js"></script>
 
 </body>
 </html>
