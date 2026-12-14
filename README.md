@@ -13,7 +13,7 @@ El sitio fue desarrollado utilizando HTML5, CSS3 y JavaScript, con Bootstrap com
 
 ## Documentación y presentación
 
-- **PDF de documentación:** https://drive.google.com/file/d/1EykZOWyCPS4QOpCoMokMup6bkXyNxkTL/view?usp=sharing
+- **DOCX:** [https://drive.google.com/file/d/1EykZOWyCPS4QOpCoMokMup6bkXyNxkTL/view?usp=sharing](https://docs.google.com/document/d/12eOL2lLeBXQ9LHeh22bHzdm0WYuNlFd2/edit?usp=sharing&ouid=104563991733166753555&rtpof=true&sd=true)
 
 ---
 
@@ -44,7 +44,7 @@ TP-FINAL-INFORMATICA/
 ├── js/
 │   ├── gallery.js
 │   ├── juego.js
-│   └── verificador.js
+│   └── contacto.js
 │
 ├── tratamientos/
 │   ├── dermapen.html
@@ -54,10 +54,11 @@ TP-FINAL-INFORMATICA/
 │   ├── tratamiento-capilar.html
 │   └── tratamiento-corporal.html
 │
+├── index.html
 ├── contacto.html
 ├── creditos.html
 ├── galeria.html
-├── index.html
+├── tratamientos.html
 └── juego.html
 ```
 
